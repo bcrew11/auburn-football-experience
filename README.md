@@ -1,4 +1,4 @@
-# The Auburn Football Experience
+# Auburn Football: The Alex Golesh Experience
 
 An article by Brooks Crew, published with GitHub Pages.
 
